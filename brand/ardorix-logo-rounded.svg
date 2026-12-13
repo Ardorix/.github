@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Ardorix</title>
+  <rect width="512" height="512" rx="96" fill="#1F3B2D"/>
+  <path d="M256 92 L392 410 H326 L256 236 L186 410 H120 Z" fill="#F3EEDC"/>
+  <path d="M256 300 C228 330 226 362 256 392 C286 362 284 330 256 300 Z" fill="#F2A541"/>
+  <path d="M256 334 C244 348 244 364 256 378 C268 364 268 348 256 334 Z" fill="#FFE08A"/>
+</svg>
